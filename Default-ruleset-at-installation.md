@@ -8,6 +8,7 @@ matrix-off: chrome-extension-scheme true
 matrix-off: chrome-scheme true
 matrix-off: moz-extension-scheme true
 matrix-off: opera-scheme true
+matrix-off: vivaldi-scheme true
 matrix-off: wyciwyg-scheme true
 noscript-spoof: * true
 referrer-spoof: * true
