@@ -131,3 +131,5 @@ This one is useful when you click on a blocked Youtube embedded in a frame on a 
     youtube-nocookie.com ytimg.com * allow
 
 ---
+
+New rulesets are added and exist in ruleset recipes. Feel free to contribute as instructed at https://github.com/uBlockOrigin/uMatrix-issues/wiki/Contributing-ruleset-recipes
