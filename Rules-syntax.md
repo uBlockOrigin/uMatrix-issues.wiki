@@ -2,8 +2,6 @@ Rules are used in a broad sense here: let's rather call them "directives". Most 
 
 Each line is a directive. Empty lines will be skipped.
 
-The `#` character can be used for commenting, and for each line, the parser will ignore the first occurrence of `#` and everything following it.
-
 A directive starts with a directive keyword, immediately followed by the `:` which character is used to tell a parser that we are dealing with a directive keyword.
 
 There are currently two directives: `rule:` and `matrix:`. However, the `rule:` directive can be omitted, because it is implicit when there is no directive. Since most directives will be rules, it would be inconvenient to be forced to use `rule:` for each rule.
