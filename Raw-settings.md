@@ -137,6 +137,18 @@ Replaying only the origin part is meant to lower undue breakage and improve perf
 
 ***
 
+#### `consoleLogLevel`
+
+Default: `unset`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+
+For development purposes only.
+
+If set to `info`, prints debug messages to the browser console.
+
+***
+
 #### `contributorMode`
 
 [TODO]
