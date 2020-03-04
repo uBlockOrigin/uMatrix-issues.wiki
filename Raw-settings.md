@@ -54,6 +54,16 @@ If `unset`, uMatrix will use whatever backend storage which is optimal for the c
 
 ***
 
+#### `cacheStorageCompression`
+
+Default: `true`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604)/[1.4.1b6](https://github.com/gorhill/uMatrix/commit/41133dffd29f79b5281dae254142c79d0493da63) and above.
+
+If set to true, uMatrix will lz4-compress data before storing it in its cache storage. The cache storage is used for storing downloaded filter lists, compiled filter lists, selfies. This setting work when `IndexedDB` is used as the cache storage backend (by default with Firefox/Firefox for Android). See [uBO #141](https://github.com/uBlockOrigin/uBlock-issues/issues/141) for related discussion.
+
+***
+
 #### `contributorMode`
 
 [TODO]
