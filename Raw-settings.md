@@ -10,7 +10,7 @@ To restore any one setting to its original built-in value, just remove the whole
 
 Default: `false`
 
-uMatrix [1.4.1b](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/048bfd251c9b8eeafce020b4f894d736044d6a6f).
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/048bfd251c9b8eeafce020b4f894d736044d6a6f).
 
 If set to true, uMatrix will ensure the browser cache is bypassed when fetching a remote resource.
 
@@ -22,7 +22,7 @@ This is for the convenience of filter list maintainers who may want to test the 
 
 Default: `30` seconds.
 
-uMatrix [1.4.1b](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
 
 The number of seconds after which uMatrix throws an error when a remote server fails to respond to a request.
 
@@ -32,9 +32,25 @@ The number of seconds after which uMatrix throws an error when a remote server f
 
 Default: `120` seconds.
 
-uMatrix [1.4.1b](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
 
 When the auto-updater kicks in and an asset in need of update is fetched, this is the number of seconds to wait before fetching the next asset which needs to be updated. The delay helps spread the load on CPU and memory as a result of loading/parsing/compiling the filter lists which have been updated.
+
+***
+
+#### `cacheStorageAPI`
+
+Default: `unset`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604)/[1.4.1b6](https://github.com/gorhill/uMatrix/commit/41133dffd29f79b5281dae254142c79d0493da63) and above.
+
+If set to `browser.storage.local`, uMatrix will use WebExtensions storage as a backend to cache storage.
+
+Additionally, should `indexedDB` not be available for whatever reason, uMatrix will automatically fallback to `browser.storage.local`.
+
+If set to `indexedDB`, uMatrix will use IndexedDB as a backend to the cache storage, potentially increasing performance and reducing memory usage. See [uBO #328](https://github.com/uBlockOrigin/uBlock-Issues/issues/328) for details. Bad side effects - filter lists will be out of date in Chrome incognito mode - [uBO #399](https://github.com/uBlockOrigin/uBlock-Issues/issues/399).
+
+If `unset`, uMatrix will use whatever backend storage which is optimal for the current platform.
 
 ***
 
