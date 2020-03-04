@@ -103,6 +103,16 @@ This is useful to exclude commonly used actual hostnames from being re-run throu
 
 ***
 
+#### `cnameIgnoreRootDocument`
+
+Default: `true`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/a16e4161de5b33856312226e71b05c6eef8bf83a).
+
+Tells uMatrix to skip CNAME-lookup for root document.
+
+***
+
 #### `contributorMode`
 
 [TODO]
