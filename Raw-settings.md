@@ -296,3 +296,28 @@ Note that using a custom value for image placeholder can make you fingerprintabl
 Override this value if you want to customize the border value for all placeholders.
 
 Note that using a custom value for image placeholder can make you fingerprintable.
+
+***
+
+#### `suspendTabsUntilReady`
+
+Default: `unset`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+
+Possible values:
+
+- `unset` - leave it to the platform to pick the optimal behavior (default, Firefox - enabled, Chromium - disabled)
+- `no` - do no suspend tab loading at launch time
+- `yes` - suspend tab loading at launch time
+
+In Firefox this feature is active by default thanks to ["persistent startup listeners"](https://bugzilla.mozilla.org/show_bug.cgi?id=1503721).
+
+If enabled, uMatrix will hard block all network requests when the browser launches until all the filter lists and rules are loaded and ready, at which time uMatrix will force a reload of the tabs for which there were network requests blocked during the setup phase.
+
+Disclaimer: especially in Chromium based browsers, even with this setting enabled, it's impossible for uMatrix to guarantee with 100% certainty that everything will be properly blocked when the browser is launched. **This is a by-design browser issue** -- do not open an issue on uMatrix issue tracker about this.
+
+Related browser issues:
+
+- Chromium: https://bugs.chromium.org/p/chromium/issues/detail?id=523634
+- Firefox: https://bugzilla.mozilla.org/show_bug.cgi?id=1378459, fixed by https://bugzilla.mozilla.org/show_bug.cgi?id=1447551.
