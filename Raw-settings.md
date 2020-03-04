@@ -151,7 +151,13 @@ If set to `info`, prints debug messages to the browser console.
 
 #### `contributorMode`
 
-[TODO]
+Default: `false`.
+
+Introduced in [v1.3.4](https://github.com/gorhill/uMatrix/commit/55b9f1c64561186a77ab5b45af69b6eaced18a9a).
+
+Enables _contributor mode_.
+
+New text area "My recipes" in Dashboard, Assets tab. Makes easier to test and contribute ruleset recipes. (WIP)
 
 ***
 
