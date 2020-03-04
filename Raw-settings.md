@@ -174,6 +174,18 @@ The main purpose of this setting is to serve as a workaround for [issue #912](ht
 
 ***
 
+#### `disableWebAssembly`
+
+Default: `false`.
+
+Introduced in [v1.3.4](https://github.com/gorhill/uMatrix/commit/55b9f1c64561186a77ab5b45af69b6eaced18a9a).
+
+For development purposes only.
+
+If set to `true`, turns off [_WebAssembly_](https://developer.mozilla.org/en-US/docs/WebAssembly/Concepts) optimizations in uMatrix code.
+
+***
+
 #### `enforceEscapedFragment`
 
 - Type: boolean (default to `true`)
