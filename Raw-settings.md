@@ -6,6 +6,18 @@ To restore any one setting to its original built-in value, just remove the whole
 
 ***
 
+#### `assetFetchBypassBrowserCache`
+
+Default: `false`
+
+uMatrix 1.4.1b and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/048bfd251c9b8eeafce020b4f894d736044d6a6f).
+
+If set to true, uMatrix will ensure the browser cache is bypassed when fetching a remote resource.
+
+This is for the convenience of filter list maintainers who may want to test the latest version of their lists when fetched from their remote location.
+
+***
+
 #### `contributorMode`
 
 [TODO]
