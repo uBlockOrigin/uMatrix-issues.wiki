@@ -303,7 +303,7 @@ Note that using a custom value for image placeholder can make you fingerprintabl
 
 Default: `unset`.
 
-uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+uMatrix [1.3.17b1](https://github.com/gorhill/uMatrix/commit/fb94c85df184e7c7f3481804c57cffe426d7585c)/[1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
 
 Possible values:
 
