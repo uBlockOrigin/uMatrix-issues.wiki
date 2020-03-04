@@ -74,6 +74,18 @@ Whether uMatrix should ignore to re-run a network request through the filtering 
 
 ***
 
+#### `cnameIgnoreExceptions`
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/91e702cebbe52137f59a94f55e46d31f95eb98b9).
+
+Whether to bypass the uncloaking of network requests which were excepted by filters/rules.
+
+This is necessary so as to avoid undue breakage by having exception filters being rendered useless as a result of CNAME-uncloaking.
+
+For example, `google-analytics.com` uncloaks to `www-google-analytics.l.google.com` and both hostnames appear in Peter Lowe's list, which means exception filters for `google-analytics.com` (to fix site breakage) would be rendered useless as the uncloaking would cause the network request to be ultimately blocked.
+
+***
+
 #### `contributorMode`
 
 [TODO]
