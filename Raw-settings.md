@@ -265,6 +265,16 @@ Possible values:
 
 ***
 
+#### `manualUpdateAssetFetchPeriod`
+
+Default: `500` milliseconds.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+
+When clicking the "Update now" button in the "Assets" pane in the dashboard, this is the number of milliseconds to wait before fetching the next asset which needs to be updated. The delay helps spread the load incurred as a result of loading/processing new filter lists, and its purpose is also to be considerate to remote servers by not subjecting them to rapid-fire requests.
+
+***
+
 #### `placeholderBackground`
 
 - Type: string
