@@ -28,6 +28,16 @@ The number of seconds after which uMatrix throws an error when a remote server f
 
 ***
 
+#### `autoUpdateAssetFetchPeriod`
+
+Default: `120` seconds.
+
+uMatrix [1.4.1b](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above.
+
+When the auto-updater kicks in and an asset in need of update is fetched, this is the number of seconds to wait before fetching the next asset which needs to be updated. The delay helps spread the load on CPU and memory as a result of loading/parsing/compiling the filter lists which have been updated.
+
+***
+
 #### `contributorMode`
 
 [TODO]
