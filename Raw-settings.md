@@ -125,6 +125,18 @@ For efficiency purpose, uMatrix will cache alias=>CNAME associations for reuse s
 
 ***
 
+#### `cnameReplayFullURL`
+
+Default: `false`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/a16e4161de5b33856312226e71b05c6eef8bf83a).
+
+Tells uMatrix whether after CNAME-uncloaking replay through the filtering engine the whole URL or just the origin part of it.
+
+Replaying only the origin part is meant to lower undue breakage and improve performance by avoiding repeating the pattern-matching of the whole URL -- which pattern-matching was most likely already accomplished with the original request.
+
+***
+
 #### `contributorMode`
 
 [TODO]
