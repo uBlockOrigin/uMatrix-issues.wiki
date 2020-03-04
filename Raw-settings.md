@@ -249,6 +249,22 @@ Note that using a custom value for image placeholder can make you fingerprintabl
 
 ***
 
+#### `loggerPopupType`
+
+Default: `popup`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/bcf5ac1feec0019663a3ad564caeb1c67679791e).
+
+Control the type of window to be used when the logger is launched as a separate window. Introduced to solve issues with missing/disabled titlebar buttons, resizing, incorrect drawing ([uBO #663](https://github.com/uBlockOrigin/uBlock-issues/issues/663)).
+
+Possible values:
+
+- `popup` - browser window without toolbars (default)
+- `normal` - normal browser window with all toolbars and buttons
+- any other value defined in [Chromium](https://developer.chrome.com/extensions/windows#type-CreateType) or [Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/windows/CreateType#Type) documentation.
+
+***
+
 #### `placeholderBackground`
 
 - Type: string
