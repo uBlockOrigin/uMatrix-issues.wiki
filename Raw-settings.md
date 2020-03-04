@@ -64,6 +64,16 @@ If set to true, uMatrix will lz4-compress data before storing it in its cache st
 
 ***
 
+#### `cnameIgnore1stParty`
+
+Default: `true`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/3a564c199260a857f3d78d5f12b8c3f1aa85b865).
+
+Whether uMatrix should ignore to re-run a network request through the filtering engine when the CNAME hostname is 1st-party to the alias hostname.
+
+***
+
 #### `contributorMode`
 
 [TODO]
