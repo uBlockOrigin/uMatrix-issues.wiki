@@ -86,6 +86,23 @@ For example, `google-analytics.com` uncloaks to `www-google-analytics.l.google.c
 
 ***
 
+#### `cnameIgnoreList`
+
+Default: `unset`.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/3a564c199260a857f3d78d5f12b8c3f1aa85b865).
+
+Possible values:
+
+- Space-separated list of hostnames.
+- `*` - all hostnames.
+
+This tells uMatrix to NOT re-run the network request through uMatrix filtering engine with the CNAME hostname.
+
+This is useful to exclude commonly used actual hostnames from being re-run through uMatrix filtering engine, so as to avoid pointless overhead.
+
+***
+
 #### `contributorMode`
 
 [TODO]
