@@ -113,6 +113,18 @@ Tells uMatrix to skip CNAME-lookup for root document.
 
 ***
 
+#### `cnameMaxTTL`
+
+Default: `60` minutes.
+
+uMatrix [1.4.1b4](https://github.com/gorhill/uMatrix/commit/9b292304d33a44465922200efa5f8b378d0f9604) and above, based on [uBlock Origin commit](https://github.com/gorhill/uBlock/commit/3a564c199260a857f3d78d5f12b8c3f1aa85b865).
+
+This tells uMatrix to clear its CNAME cache after the specified time.
+
+For efficiency purpose, uMatrix will cache alias=>CNAME associations for reuse so as to reduce calls to `browser.dns.resolve`. All the associations will be cleared after the specified time to ensure the map does not grow too large and too ensure uMatrix uses up to date CNAME information.
+
+***
+
 #### `contributorMode`
 
 [TODO]
