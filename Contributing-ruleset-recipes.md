@@ -13,7 +13,7 @@ The strictest ruleset for which recipes must un-break sites is:
 - All 3rd-party frames are blocked by default
 - All stock hosts files are enabled
 
-![matrix with strict rules](https://user-images.githubusercontent.com/886325/77255025-d5ef9880-6c64-11ea-971e-0ac3689c0fc9.png)
+![matrix with strict rules](https://user-images.githubusercontent.com/886325/77255298-a5106300-6c66-11ea-81e4-751e04b1e3ba.png)
 
 ***
 
